@@ -1,0 +1,132 @@
+Building AjavLimiterMB by Ajav  (/workspace/scratch/4474df9a9f40/AjavLimiterMB/plugins/AjavLimiterMB)
+  MPC Plugin SDK 1.2
+  toolchain: zig   target: all   release
+Using zig 0.17.1 (from $ZIG)
+
+[1/7] Native build (for host_sim and testing on this computer)
+  [native] compiling 1 source file -> build/native/ajavlimitermb.so
+  [native] ok (2.7 MB, 0.1s)
+
+[2/7] Parameter dump (host_sim) -> build/params.json
+  host_sim dump -> build/params.json
+
+[3/7] arm32 build (MPC Live/X/One (32-bit))
+  [arm32] compiling 1 source file -> build/Ajav - VST - AjavLimiterMB/VST/ajavlimitermb-arm32.so
+  [arm32] ok (231 KB, 0.0s)
+
+[4/7] arm64 build (MPC Live II/One+/Key 61/X SE/3 (64-bit))
+  [arm64] compiling 1 source file -> build/Ajav - VST - AjavLimiterMB/VST/ajavlimitermb-arm64.so
+  [arm64] ok (277 KB, 0.0s)
+
+[5/7] Assemble output folder: build/Ajav - VST - AjavLimiterMB/
+  copied plugin.json
+  gen_ui.py (ui.json) -> Plugin Skins/
+  gen_ui: NOTE: drawn bipolar (centre-zero) by auto-detection: "Sub Trim", "Low Trim", "Mid Trim", "Presence Trim", "Air Trim". Set "polarity" to override.
+  copied 23 asset files from assets/ into Plugin Skins/
+
+[6/7] version.xml
+  version 1.0.0.0, uiversion 0.1.0.0
+
+[7/7] Validate
+Validating /workspace/scratch/4474df9a9f40/AjavLimiterMB/plugins/AjavLimiterMB/build/Ajav - VST - AjavLimiterMB
+OK     plugin.json: AjavLimiterMB by Ajav (effect, uid ALMB)
+OK     folder name "Ajav - VST - AjavLimiterMB"
+OK     file32: ajavlimitermb-arm32.so is a 32-bit ARM shared object
+OK     file32: needed libraries: libm.so.6, libc.so.6, ld-linux-armhf.so.3, libdl.so.2
+OK     file32: max GLIBC requirement 2.27
+OK     file32: exports VSTPluginMain
+OK     file64: ajavlimitermb-arm64.so is a 64-bit AArch64 shared object
+OK     file64: needed libraries: libm.so.6, libc.so.6, libpthread.so.0, libdl.so.2
+OK     file64: max GLIBC requirement 2.27
+OK     file64: exports VSTPluginMain
+OK     uid matches the binary (ALMB)
+OK     name matches the binary (AjavLimiterMB)
+OK     manufacturer matches the binary (Ajav)
+OK     kind matches the binary (effect)
+OK     numInputs matches the binary (2)
+OK     numOutputs matches the binary (2)
+OK     knob 1 (knobs[0]) -> [0] "Input Gain", label "Input", value "0.0"
+OK     knob 2 (knobs[1]) -> [1] "Ceiling", label "Ceiling", value "-1.0"
+OK     knob 3 (knobs[2]) -> [3] "Auto Master", label "Auto", value "Off"
+OK     SHIFT knob 1 (shiftKnobs[0]) -> [4] "Target", label "Target", value "-12.0"
+OK     SHIFT knob 2 (shiftKnobs[1]) -> [5] "Amount", label "Amount", value "70"
+OK     SHIFT knob 3 (shiftKnobs[2]) -> [2] "Release", label "Release", value "100"
+OK     TUI.json: Q-Link group rectangles enclose their controls evenly
+OK     TUI.json: 15 text styles complete (font name, style, height)
+OK     TUI.json: pictures take 37 MB decoded in all (15 files)
+OK     TUI.json: all parameter handles are within 0..58
+OK     TUI.json: image bandgr.png present
+OK     TUI.json: image conf.png present
+OK     TUI.json: image corr.png present
+OK     TUI.json: image crest.png present
+OK     TUI.json: image drive.png present
+OK     TUI.json: image finalgr.png present
+OK     TUI.json: image fix.png present
+OK     TUI.json: image gr.png present
+OK     TUI.json: image hit_area.png present
+OK     TUI.json: image loud.png present
+OK     TUI.json: image magic.png present
+OK     TUI.json: image out.png present
+OK     TUI.json: image page_auto.png present
+OK     TUI.json: image page_high.png present
+OK     TUI.json: image page_low.png present
+OK     TUI.json: image page_main.png present
+OK     TUI.json: image page_meter.png present
+OK     TUI.json: image page_xover.png present
+OK     TUI.json: image peak.png present
+OK     TUI.json: image precision.png present
+OK     TUI.json: image rms.png present
+OK     TUI.json: image seg3_off.png present
+OK     TUI.json: image seg3_on.png present
+OK     TUI.json: image toggle_off.png present
+OK     TUI.json: image toggle_on.png present
+OK     TUI.json: image tp.png present
+OK     TUI.json: 6 tabs
+OK     Q-Links.json: 6 tab maps, all values in range
+OK     no GUI layouts: the MPC desktop software shows TUI.json scaled to 0.57 in the plugin window (docs/desktop-gui.md)
+OK     version.xml uiversion 0.1.0.0
+0 errors, 0 warnings
+
+========================================================================
+Build finished: Ajav - VST - AjavLimiterMB
+  Output folder: /workspace/scratch/4474df9a9f40/AjavLimiterMB/plugins/AjavLimiterMB/build/Ajav - VST - AjavLimiterMB
+    plugin.json                              649 B
+    version.xml                              152 B
+    Plugin Skins/Q-Links.json                5 KB
+    Plugin Skins/TUI.json                    215 KB
+    Plugin Skins/bandgr.png                  34 KB
+    Plugin Skins/conf.png                    63 KB
+    Plugin Skins/corr.png                    43 KB
+    Plugin Skins/crest.png                   48 KB
+    Plugin Skins/drive.png                   48 KB
+    Plugin Skins/finalgr.png                 33 KB
+    Plugin Skins/fix.png                     22 KB
+    Plugin Skins/gr.png                      57 KB
+    Plugin Skins/hit_area.png                70 B
+    Plugin Skins/loud.png                    32 KB
+    Plugin Skins/magic.png                   14 KB
+    Plugin Skins/out.png                     45 KB
+    Plugin Skins/page_auto.png               25 KB
+    Plugin Skins/page_high.png               16 KB
+    Plugin Skins/page_low.png                17 KB
+    Plugin Skins/page_main.png               24 KB
+    Plugin Skins/page_meter.png              23 KB
+    Plugin Skins/page_xover.png              19 KB
+    Plugin Skins/peak.png                    48 KB
+    Plugin Skins/precision.png               1.7 MB
+    Plugin Skins/rms.png                     35 KB
+    Plugin Skins/seg3_off.png                611 B
+    Plugin Skins/seg3_on.png                 713 B
+    Plugin Skins/toggle_custom_off.png       872 B
+    Plugin Skins/toggle_custom_on.png        981 B
+    Plugin Skins/toggle_off.png              1 KB
+    Plugin Skins/toggle_on.png               1 KB
+    Plugin Skins/tp.png                      83 KB
+    VST/ajavlimitermb-arm32.so               231 KB
+    VST/ajavlimitermb-arm64.so               277 KB
+  Native test build: /workspace/scratch/4474df9a9f40/AjavLimiterMB/plugins/AjavLimiterMB/build/native/ajavlimitermb.so
+
+Next:
+  * Make a zip for sharing:   python tools/package.py plugins/AjavLimiterMB
+  * Or copy the output folder into a folder named "VST2 Plugins" on your MPC's drive (see INSTALL.txt in the zip).
+  * To try it in the MPC software on this computer, rebuild with --desktop, then use tools/mpc_local.py install.

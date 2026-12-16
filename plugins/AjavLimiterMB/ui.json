@@ -1,0 +1,707 @@
+{
+  "kit": {
+    "theme": "cyan",
+    "accent": "ffe8ba73"
+  },
+  "style": {
+    "background": "ff20201e",
+    "accent": "ffe8ba73",
+    "text": "ffe8e4da",
+    "muted": "ffbdb9ac"
+  },
+  "qlinkGroups": "rows",
+  "knobImage": "precision.png",
+  "knobFrames": 127,
+  "pages": [
+    {
+      "name": "MAIN",
+      "controls": [
+        {
+          "param": "Input Gain",
+          "widget": "knob"
+        },
+        {
+          "param": "Ceiling",
+          "widget": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Auto Master",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Target",
+          "widget": "knob"
+        },
+        {
+          "param": "Amount",
+          "widget": "knob"
+        },
+        {
+          "param": "Style",
+          "widget": "switch"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        }
+      ],
+      "background": "page_main.png",
+      "art": [
+        {
+          "image": "peak.png",
+          "param": "Input L",
+          "x": 36,
+          "y": 244,
+          "w": 55,
+          "h": 198,
+          "frames": 67
+        },
+        {
+          "image": "peak.png",
+          "param": "Input R",
+          "x": 100,
+          "y": 244,
+          "w": 55,
+          "h": 198,
+          "frames": 67
+        },
+        {
+          "image": "out.png",
+          "param": "Output L",
+          "x": 164,
+          "y": 244,
+          "w": 55,
+          "h": 198,
+          "frames": 61
+        },
+        {
+          "image": "out.png",
+          "param": "Output R",
+          "x": 228,
+          "y": 244,
+          "w": 55,
+          "h": 198,
+          "frames": 61
+        },
+        {
+          "image": "gr.png",
+          "param": "Sub GR",
+          "x": 325,
+          "y": 244,
+          "w": 94,
+          "h": 198,
+          "frames": 49
+        },
+        {
+          "image": "gr.png",
+          "param": "Low GR",
+          "x": 446,
+          "y": 244,
+          "w": 94,
+          "h": 198,
+          "frames": 49
+        },
+        {
+          "image": "gr.png",
+          "param": "Mid GR",
+          "x": 567,
+          "y": 244,
+          "w": 94,
+          "h": 198,
+          "frames": 49
+        },
+        {
+          "image": "gr.png",
+          "param": "Presence GR",
+          "x": 688,
+          "y": 244,
+          "w": 94,
+          "h": 198,
+          "frames": 49
+        },
+        {
+          "image": "gr.png",
+          "param": "Air GR",
+          "x": 809,
+          "y": 244,
+          "w": 94,
+          "h": 198,
+          "frames": 49
+        },
+        {
+          "image": "loud.png",
+          "param": "K Loudness",
+          "x": 1100,
+          "y": 220,
+          "w": 143,
+          "h": 49,
+          "frames": 61
+        },
+        {
+          "image": "tp.png",
+          "param": "Recon Peak L",
+          "x": 1100,
+          "y": 296,
+          "w": 143,
+          "h": 49,
+          "frames": 127
+        },
+        {
+          "image": "finalgr.png",
+          "param": "Final GR",
+          "x": 1100,
+          "y": 372,
+          "w": 143,
+          "h": 49,
+          "frames": 49
+        }
+      ]
+    },
+    {
+      "name": "LOW",
+      "controls": [
+        {
+          "param": "Sub Trim",
+          "widget": "knob"
+        },
+        {
+          "param": "Low Trim",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Trim",
+          "widget": "knob"
+        },
+        {
+          "param": "Band Solo",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Sub Limit",
+          "widget": "knob"
+        },
+        {
+          "param": "Low Limit",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Limit",
+          "widget": "knob"
+        },
+        {
+          "param": "Stereo Link",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub Rel",
+          "widget": "knob"
+        },
+        {
+          "param": "Low Rel",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid Rel",
+          "widget": "knob"
+        },
+        {
+          "param": "Gain Match",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      "background": "page_low.png",
+      "art": [
+        {
+          "image": "bandgr.png",
+          "param": "Sub GR",
+          "x": 208,
+          "y": 508,
+          "w": 94,
+          "h": 102,
+          "frames": 49
+        },
+        {
+          "image": "bandgr.png",
+          "param": "Low GR",
+          "x": 528,
+          "y": 508,
+          "w": 94,
+          "h": 102,
+          "frames": 49
+        },
+        {
+          "image": "bandgr.png",
+          "param": "Mid GR",
+          "x": 848,
+          "y": 508,
+          "w": 94,
+          "h": 102,
+          "frames": 49
+        },
+        {
+          "image": "finalgr.png",
+          "param": "Final GR",
+          "x": 1015,
+          "y": 540,
+          "w": 143,
+          "h": 49,
+          "frames": 49
+        }
+      ]
+    },
+    {
+      "name": "HIGH",
+      "controls": [
+        {
+          "param": "Presence Trim",
+          "widget": "knob"
+        },
+        {
+          "param": "Air Trim",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Band Solo",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Presence Limit",
+          "widget": "knob"
+        },
+        {
+          "param": "Air Limit",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Stereo Link",
+          "widget": "knob"
+        },
+        {
+          "param": "Presence Rel",
+          "widget": "knob"
+        },
+        {
+          "param": "Air Rel",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Gain Match",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      "background": "page_high.png",
+      "art": [
+        {
+          "image": "bandgr.png",
+          "param": "Presence GR",
+          "x": 208,
+          "y": 508,
+          "w": 94,
+          "h": 102,
+          "frames": 49
+        },
+        {
+          "image": "bandgr.png",
+          "param": "Air GR",
+          "x": 528,
+          "y": 508,
+          "w": 94,
+          "h": 102,
+          "frames": 49
+        },
+        {
+          "image": "finalgr.png",
+          "param": "Final GR",
+          "x": 1015,
+          "y": 540,
+          "w": 143,
+          "h": 49,
+          "frames": 49
+        }
+      ]
+    },
+    {
+      "name": "XOVER",
+      "controls": [
+        {
+          "param": "Sub / Low",
+          "widget": "knob"
+        },
+        {
+          "param": "Low / Mid",
+          "widget": "knob"
+        },
+        {
+          "param": "Mid / Pres",
+          "widget": "knob"
+        },
+        {
+          "param": "Pres / Air",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Punch Guard",
+          "widget": "knob"
+        },
+        {
+          "param": "Stereo Link",
+          "widget": "knob"
+        },
+        {
+          "param": "Gain Match",
+          "widget": "switch"
+        },
+        {
+          "param": "Band Solo",
+          "widget": "knob",
+          "overlay": "menu"
+        }
+      ],
+      "background": "page_xover.png",
+      "art": [
+        {
+          "image": "rms.png",
+          "param": "Sub RMS",
+          "x": 70,
+          "y": 225,
+          "w": 150,
+          "h": 235,
+          "frames": 31
+        },
+        {
+          "image": "rms.png",
+          "param": "Low RMS",
+          "x": 308,
+          "y": 225,
+          "w": 150,
+          "h": 235,
+          "frames": 31
+        },
+        {
+          "image": "rms.png",
+          "param": "Mid RMS",
+          "x": 546,
+          "y": 225,
+          "w": 150,
+          "h": 235,
+          "frames": 31
+        },
+        {
+          "image": "rms.png",
+          "param": "Presence RMS",
+          "x": 784,
+          "y": 225,
+          "w": 150,
+          "h": 235,
+          "frames": 31
+        },
+        {
+          "image": "rms.png",
+          "param": "Air RMS",
+          "x": 1022,
+          "y": 225,
+          "w": 150,
+          "h": 235,
+          "frames": 31
+        }
+      ]
+    },
+    {
+      "name": "AUTO",
+      "controls": [
+        {
+          "param": "Auto Master",
+          "widget": "switch"
+        },
+        {
+          "param": "Target",
+          "widget": "knob"
+        },
+        {
+          "param": "Amount",
+          "widget": "knob"
+        },
+        {
+          "param": "Style",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Punch Guard",
+          "widget": "knob"
+        },
+        {
+          "param": "Input Gain",
+          "widget": "knob"
+        },
+        {
+          "param": "Ceiling",
+          "widget": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob"
+        }
+      ],
+      "background": "page_auto.png",
+      "art": [
+        {
+          "image": "fix.png",
+          "param": "Sub Auto",
+          "x": 37,
+          "y": 264,
+          "w": 150,
+          "h": 56,
+          "frames": 41
+        },
+        {
+          "image": "fix.png",
+          "param": "Low Auto",
+          "x": 210,
+          "y": 264,
+          "w": 150,
+          "h": 56,
+          "frames": 41
+        },
+        {
+          "image": "fix.png",
+          "param": "Mid Auto",
+          "x": 383,
+          "y": 264,
+          "w": 150,
+          "h": 56,
+          "frames": 41
+        },
+        {
+          "image": "fix.png",
+          "param": "Presence Auto",
+          "x": 556,
+          "y": 264,
+          "w": 150,
+          "h": 56,
+          "frames": 41
+        },
+        {
+          "image": "fix.png",
+          "param": "Air Auto",
+          "x": 729,
+          "y": 264,
+          "w": 150,
+          "h": 56,
+          "frames": 41
+        },
+        {
+          "image": "drive.png",
+          "param": "Auto Drive",
+          "x": 39,
+          "y": 380,
+          "w": 213,
+          "h": 56,
+          "frames": 37
+        },
+        {
+          "image": "conf.png",
+          "param": "Confidence",
+          "x": 288,
+          "y": 380,
+          "w": 213,
+          "h": 56,
+          "frames": 51
+        },
+        {
+          "image": "crest.png",
+          "param": "Input Crest",
+          "x": 537,
+          "y": 380,
+          "w": 213,
+          "h": 56,
+          "frames": 41
+        },
+        {
+          "image": "magic.png",
+          "param": "Auto Master",
+          "x": 955,
+          "y": 247,
+          "w": 278,
+          "h": 130,
+          "frames": 2
+        }
+      ]
+    },
+    {
+      "name": "METER",
+      "controls": [
+        {
+          "param": "Gain Match",
+          "widget": "switch"
+        },
+        {
+          "param": "Bypass",
+          "widget": "switch"
+        },
+        {
+          "param": "Ceiling",
+          "widget": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      "background": "page_meter.png",
+      "art": [
+        {
+          "image": "peak.png",
+          "param": "Input L",
+          "x": 45,
+          "y": 234,
+          "w": 55,
+          "h": 198,
+          "frames": 67
+        },
+        {
+          "image": "peak.png",
+          "param": "Input R",
+          "x": 120,
+          "y": 234,
+          "w": 55,
+          "h": 198,
+          "frames": 67
+        },
+        {
+          "image": "out.png",
+          "param": "Output L",
+          "x": 195,
+          "y": 234,
+          "w": 55,
+          "h": 198,
+          "frames": 61
+        },
+        {
+          "image": "out.png",
+          "param": "Output R",
+          "x": 270,
+          "y": 234,
+          "w": 55,
+          "h": 198,
+          "frames": 61
+        },
+        {
+          "image": "tp.png",
+          "param": "Recon Peak L",
+          "x": 368,
+          "y": 236,
+          "w": 143,
+          "h": 49,
+          "frames": 127
+        },
+        {
+          "image": "tp.png",
+          "param": "Recon Peak R",
+          "x": 668,
+          "y": 236,
+          "w": 143,
+          "h": 49,
+          "frames": 127
+        },
+        {
+          "image": "loud.png",
+          "param": "K Loudness",
+          "x": 368,
+          "y": 363,
+          "w": 143,
+          "h": 49,
+          "frames": 61
+        },
+        {
+          "image": "loud.png",
+          "param": "K Short",
+          "x": 668,
+          "y": 363,
+          "w": 143,
+          "h": 49,
+          "frames": 61
+        },
+        {
+          "image": "finalgr.png",
+          "param": "Final GR",
+          "x": 368,
+          "y": 490,
+          "w": 143,
+          "h": 49,
+          "frames": 49
+        },
+        {
+          "image": "corr.png",
+          "param": "Correlation",
+          "x": 981,
+          "y": 240,
+          "w": 213,
+          "h": 56,
+          "frames": 41
+        },
+        {
+          "image": "crest.png",
+          "param": "Input Crest",
+          "x": 981,
+          "y": 363,
+          "w": 213,
+          "h": 56,
+          "frames": 41
+        }
+      ]
+    }
+  ]
+}

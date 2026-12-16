@@ -1,0 +1,9 @@
+{
+ "name":"AjavLimiterMB","manufacturer":"Ajav","version":"1.0.0","sdk-version":"1.2",
+ "format":"vst2","kind":"effect","uid":"ALMB","numInputs":2,"numOutputs":2,
+ "category":"Effect","shortName":"AjavLimitMB",
+ "knobs":[{"parameter":0,"label":"Input"},{"parameter":1,"label":"Ceiling"},{"parameter":3,"label":"Auto"}],
+ "shiftKnobs":[{"parameter":4,"label":"Target"},{"parameter":5,"label":"Amount"},{"parameter":2,"label":"Release"}],
+ "file32":"VST/ajavlimitermb-arm32.so","file64":"VST/ajavlimitermb-arm64.so",
+ "description":"Five-band stereo mastering limiter with adaptive spectral balance, loudness assist, and measured real-time meters."
+}

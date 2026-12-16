@@ -1,0 +1,2 @@
+PASS: 28 read-only telemetry parameters, 384-sample latency, input L -6.024/R -12.044 dBFS, output L -6.042/R -12.062 vs measured -6.039/-12.059 dBFS
+PASS: automatic programme adaptation; final GR 1.42 dB, K loudness -10.45 LU, confidence 100.00%

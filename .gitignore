@@ -1,0 +1,8 @@
+sdk
+plugins/*/build/
+plugins/*/assets/
+tests/dsp_audit
+tests/telemetry
+tmp/
+__pycache__/
+dist/*.wav

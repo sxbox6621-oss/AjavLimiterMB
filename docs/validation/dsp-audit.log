@@ -1,0 +1,22 @@
+PASS: 48 kHz K weighting agrees with published coefficients to 1e-12
+Crossover 44100 Hz: worst summed magnitude error 0.0003368 dB (11 tones)
+Crossover 48000 Hz: worst summed magnitude error 0.0003094 dB (11 tones)
+Crossover 96000 Hz: worst summed magnitude error 0.0001688 dB (11 tones)
+LR4 at 500 Hz: low -6.020600 dB high -6.020600 dB
+K-weighted 1 kHz stereo -20 dBFS sine: fast -19.994 LU, slow -20.149 LU
+PASS: lookahead and latency-aligned unity bypass
+Limit 44100Hz test 0: sample -1.600 dBFS, reference 8x -1.600 dB, final GR 2.11 dB
+Limit 44100Hz test 1: sample -1.600 dBFS, reference 8x -1.600 dB, final GR 2.10 dB
+Limit 44100Hz test 2: sample -1.600 dBFS, reference 8x -1.478 dB, final GR 7.84 dB
+Limit 44100Hz test 3: sample -1.600 dBFS, reference 8x -1.597 dB, final GR 5.84 dB
+Limit 48000Hz test 0: sample -1.600 dBFS, reference 8x -1.600 dB, final GR 2.11 dB
+Limit 48000Hz test 1: sample -1.602 dBFS, reference 8x -1.600 dB, final GR 1.19 dB
+Limit 48000Hz test 2: sample -1.600 dBFS, reference 8x -1.417 dB, final GR 8.52 dB
+Limit 48000Hz test 3: sample -1.600 dBFS, reference 8x -1.568 dB, final GR 5.84 dB
+Limit 96000Hz test 0: sample -1.600 dBFS, reference 8x -1.599 dB, final GR 2.11 dB
+Limit 96000Hz test 1: sample -2.835 dBFS, reference 8x -2.833 dB, final GR -0.00 dB
+Limit 96000Hz test 2: sample -1.600 dBFS, reference 8x -1.445 dB, final GR 7.54 dB
+Limit 96000Hz test 3: sample -1.600 dBFS, reference 8x -1.591 dB, final GR 5.86 dB
+AUTO music: manual K short -17.44 LU, auto -13.15 LU; drive 5.35 dB; confidence 100.00%; band corrections -0.018 -0.021 +1.481 -0.018 -0.018
+Desktop render speed 0.038 seconds per second (not hardware benchmark)
+PASS: all numerical DSP audits
