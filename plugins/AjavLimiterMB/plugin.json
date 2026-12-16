@@ -1,5 +1,5 @@
 {
- "name":"AjavLimiterMB","manufacturer":"Ajav","version":"1.0.0","sdk-version":"1.2",
+ "name":"AjavLimiterMB","manufacturer":"Ajav","version":"1.1.0","sdk-version":"1.2",
  "format":"vst2","kind":"effect","uid":"ALMB","numInputs":2,"numOutputs":2,
  "category":"Effect","shortName":"AjavLimitMB",
  "knobs":[{"parameter":0,"label":"Input"},{"parameter":1,"label":"Ceiling"},{"parameter":3,"label":"Auto"}],

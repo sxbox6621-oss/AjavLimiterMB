@@ -13,7 +13,7 @@ jobs:
           python-version: '3.12'
       - name: Install toolchain and MPC ABI SDK
         run: |
-          python -m pip install pillow ziglang==0.17.1
+          python -m pip install numpy pillow ziglang==0.17.1
           git clone https://github.com/inmusic-software/mpc-plugin-builder-sdk.git sdk
           git -C sdk checkout 0e1866d2bb7d7527b4a1bde532aa754516bd0544
       - name: Build, test and package

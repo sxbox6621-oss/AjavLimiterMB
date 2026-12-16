@@ -4,7 +4,7 @@ host_sim: testing plugins/AjavLimiterMB/build/native/ajavlimitermb.so
 == Load (MPC sequence) ==
 PASS  load: library opened and VSTPluginMain found
 PASS  AEffect: magic 'VstP', resvd2 == 0, object != NULL
-INFO  uid 'ALMB' (1095519554)  version 1000  flags 0x30  effect  2 in / 2 out  59 params  6 programs  chunks
+INFO  uid 'ALMB' (1095519554)  version 1100  flags 0x30  effect  2 in / 2 out  59 params  6 programs  chunks
 PASS  MPC load sequence: "AjavLimiterMB" by "Ajav", effect, 6 program(s), first program "Transparent"
 
 == Prepare ==
@@ -43,8 +43,8 @@ PASS  no clipping in the main pass (peak -2.68 dBFS)
 PASS  no denormals in the main pass
 
 == Check 6: timing ==
-INFO  block of 128 frames = 2.90 ms; processReplacing took on average 2.58% of that, worst block 68.48% (desktop CPU, for orientation only)
-PASS  timing: average 2.58% CPU per block
+INFO  block of 128 frames = 2.90 ms; processReplacing took on average 4.07% of that, worst block 151.45% (desktop CPU, for orientation only)
+PASS  timing: average 4.07% CPU per block
 
 == Host callbacks seen ==
 INFO  audioMasterGetTime 2168, Automate 0, UpdateDisplay 0, IOChanged 0, ProcessEvents 0 calls (0 MIDI events out)

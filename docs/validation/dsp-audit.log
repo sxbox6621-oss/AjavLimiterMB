@@ -18,5 +18,5 @@ Limit 96000Hz test 1: sample -2.835 dBFS, reference 8x -2.833 dB, final GR -0.00
 Limit 96000Hz test 2: sample -1.600 dBFS, reference 8x -1.445 dB, final GR 7.54 dB
 Limit 96000Hz test 3: sample -1.600 dBFS, reference 8x -1.591 dB, final GR 5.86 dB
 AUTO music: manual K short -17.44 LU, auto -13.15 LU; drive 5.35 dB; confidence 100.00%; band corrections -0.018 -0.021 +1.481 -0.018 -0.018
-Desktop render speed 0.038 seconds per second (not hardware benchmark)
+Desktop render speed 0.027 seconds per second (not hardware benchmark)
 PASS: all numerical DSP audits

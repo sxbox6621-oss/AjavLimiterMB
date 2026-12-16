@@ -6,9 +6,20 @@
 
 The design references the professional hardware-inspired aesthetics of Universal Audio's Precision mastering series and Topline Vocal Suite, but all graphics, controls, DSP and layout are original Ajav creations. No UAD artwork, algorithms, branding or code have been copied. The Akai MPC SDK is only the VST 2.4 host interface and skin/packaging toolchain; the signal path and all analysis are custom C++.
 
+## v1.1.0 — custom mastering console
+
+All six 1280 × 628 touch pages were redesigned using a free-positioned hardware console layout, walnut veneer, satin metal, supersampled machined rotary controls, glass instrumentation, luminous meter colors and a physical-style Auto Master switch. Each control is bound to a real parameter, and each measured display is bound to the original custom limiter DSP. No stock SDK page layout or proprietary artwork is used.
+
+- **Main:** stereo peak rails, five-band energy, band attenuation, reconstruction peaks and master controls in a single overview.
+- **Band control:** independent threshold, trim, release and audition controls in dedicated low/high views.
+- **Auto:** dedicated programme adaptation controls, measured band trims and measured status.
+- **Meters:** dedicated stereo measurement panel and reconstructed peak / dynamic range information.
+
+[Visual engineering and production notes](docs/CONSOLE.md)
+
 ## Download and installation
 
-- [Download the verified MPC installation ZIP](dist/ajavlimitermb-1.0.0-mpc.zip) · [Download audio demonstrations](dist/ajavlimitermb-1.0.0-audio-demos.zip). The repository also includes compiled ARM64 and ARM32 binaries under `dist/binaries/`, original source, all touch page previews and reproducible build scripts. [GitHub Actions](https://github.com/sxbox6621-oss/AjavLimiterMB/actions) rebuilds and validates the install archive.
+- [Download the verified MPC installation ZIP](dist/ajavlimitermb-1.1.0-mpc.zip) · [Download audio demonstrations](dist/ajavlimitermb-1.0.0-audio-demos.zip). The 1.1.0 installation archive contains both ARM64 and ARM32 binaries. Standalone historical 1.0.0 binaries remain under `dist/binaries/`; use the 1.1.0 archive for the current console. Original source, all touch page previews and reproducible build scripts are included. [GitHub Actions](https://github.com/sxbox6621-oss/AjavLimiterMB/actions) rebuilds and validates the install archive.
 - [Engineering and mathematical specification](docs/ENGINEERING.md) · [Validation reports](docs/validation/) · [Screenshots](docs/screenshots/) · [Package checksums](dist/SHA256SUMS).
 
 Requires **MPC OS 3.10.1+** on Live III. Extract the installer ZIP; copy the whole `Ajav - VST - AjavLimiterMB` folder to the root-level `VST2 Plugins` directory on your drive. In Preferences → Enhancements (Beta), enable **Enable Enhancements** and **External Plugin Support**. Add an external effect to the master bus (or individual tracks/buses). Test in a backed-up project: the host's external plugin feature is experimental. The Live III uses ARM64; the package also includes ARM32 for supported standalone models. The MPC Sample has six hardware-mapped knobs, not a touchscreen. Desktop MPC and conventional DAW binaries are not included.
@@ -81,7 +92,7 @@ This build does not claim a certified true-peak or integrated LUFS meter; see th
 ## Reproduction
 
 ```sh
-python3 -m pip install pillow ziglang==0.17.1
+python3 -m pip install numpy pillow ziglang==0.17.1
 git clone https://github.com/inmusic-software/mpc-plugin-builder-sdk.git sdk
 git -C sdk checkout 0e1866d2bb7d7527b4a1bde532aa754516bd0544
 bash tools/build-and-test.sh

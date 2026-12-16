@@ -1,0 +1,68 @@
+Validating /workspace/scratch/4474df9a9f40/AjavLimiterMB/plugins/AjavLimiterMB/build/Ajav - VST - AjavLimiterMB
+OK     plugin.json: AjavLimiterMB by Ajav (effect, uid ALMB)
+OK     folder name "Ajav - VST - AjavLimiterMB"
+OK     file32: ajavlimitermb-arm32.so is a 32-bit ARM shared object
+OK     file32: needed libraries: libm.so.6, libc.so.6, ld-linux-armhf.so.3, libdl.so.2
+OK     file32: max GLIBC requirement 2.27
+OK     file32: exports VSTPluginMain
+OK     file64: ajavlimitermb-arm64.so is a 64-bit AArch64 shared object
+OK     file64: needed libraries: libm.so.6, libc.so.6, libpthread.so.0, libdl.so.2
+OK     file64: max GLIBC requirement 2.27
+OK     file64: exports VSTPluginMain
+OK     uid matches the binary (ALMB)
+OK     name matches the binary (AjavLimiterMB)
+OK     manufacturer matches the binary (Ajav)
+OK     kind matches the binary (effect)
+OK     numInputs matches the binary (2)
+OK     numOutputs matches the binary (2)
+OK     knob 1 (knobs[0]) -> [0] "Input Gain", label "Input", value "0.0"
+OK     knob 2 (knobs[1]) -> [1] "Ceiling", label "Ceiling", value "-1.0"
+OK     knob 3 (knobs[2]) -> [3] "Auto Master", label "Auto", value "Off"
+OK     SHIFT knob 1 (shiftKnobs[0]) -> [4] "Target", label "Target", value "-12.0"
+OK     SHIFT knob 2 (shiftKnobs[1]) -> [5] "Amount", label "Amount", value "70"
+OK     SHIFT knob 3 (shiftKnobs[2]) -> [2] "Release", label "Release", value "100"
+OK     TUI.json: Q-Link group rectangles enclose their controls evenly
+OK     TUI.json: 52 text styles complete (font name, style, height)
+OK     TUI.json: pictures take 76 MB decoded in all (24 files)
+OK     TUI.json: all parameter handles are within 0..58
+OK     TUI.json: image bybtn_off.png present
+OK     TUI.json: image bybtn_on.png present
+OK     TUI.json: image chrome136.png present
+OK     TUI.json: image chrome96.png present
+OK     TUI.json: image confnum.png present
+OK     TUI.json: image console_auto.png present
+OK     TUI.json: image console_high.png present
+OK     TUI.json: image console_low.png present
+OK     TUI.json: image console_main.png present
+OK     TUI.json: image console_meter.png present
+OK     TUI.json: image console_xover.png present
+OK     TUI.json: image corrnum.png present
+OK     TUI.json: image crestnum.png present
+OK     TUI.json: image drivenum.png present
+OK     TUI.json: image fixnum.png present
+OK     TUI.json: image gainred.png present
+OK     TUI.json: image grnum.png present
+OK     TUI.json: image grwide.png present
+OK     TUI.json: image loudnum.png present
+OK     TUI.json: image masterbtn_off.png present
+OK     TUI.json: image masterbtn_on.png present
+OK     TUI.json: image matchbtn_off.png present
+OK     TUI.json: image matchbtn_on.png present
+OK     TUI.json: image peak_in.png present
+OK     TUI.json: image peak_out.png present
+OK     TUI.json: image rms0.png present
+OK     TUI.json: image rms1.png present
+OK     TUI.json: image rms2.png present
+OK     TUI.json: image rms3.png present
+OK     TUI.json: image rms4.png present
+OK     TUI.json: image spec0.png present
+OK     TUI.json: image spec1.png present
+OK     TUI.json: image spec2.png present
+OK     TUI.json: image spec3.png present
+OK     TUI.json: image spec4.png present
+OK     TUI.json: image tpnum.png present
+OK     TUI.json: 6 tabs
+OK     Q-Links.json: 6 tab maps, all values in range
+OK     no GUI layouts: the MPC desktop software shows TUI.json scaled to 0.57 in the plugin window (docs/desktop-gui.md)
+OK     version.xml uiversion 0.1.0.0
+0 errors, 0 warnings

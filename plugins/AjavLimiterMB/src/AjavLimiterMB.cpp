@@ -9,7 +9,7 @@ enum T {InL=EditCount,InR,OutL,OutR,TPL,TPR,GR1,GR2,GR3,GR4,GR5,Energy1,Energy2,
  Fix1,Fix2,Fix3,Fix4,Fix5,FinalGR,LoudMeter,ShortLoud,AutoDrive,Confidence,Crest,Corr,ParamCount};
 class AjavLimiterMB final: public mpc::Plugin {
  Master engine_; int refresh_=0;
- static mpc::PluginInfo info(){mpc::PluginInfo i;i.name="AjavLimiterMB";i.vendor="Ajav";i.uniqueId=MPC_FOURCC('A','L','M','B');i.version=1000;i.isInstrument=false;i.numInputs=2;i.numOutputs=2;i.latencySamples=Latency;return i;}
+ static mpc::PluginInfo info(){mpc::PluginInfo i;i.name="AjavLimiterMB";i.vendor="Ajav";i.uniqueId=MPC_FOURCC('A','L','M','B');i.version=1100;i.isInstrument=false;i.numInputs=2;i.numOutputs=2;i.latencySamples=Latency;return i;}
  void meter(const char* id,const char* name,float min,float max,float def,const char* unit,int decimals=1){
   auto p=mpc::floatParam(id,name,min,max,def,unit,decimals);p.automatable=false;addParam(p);
  }

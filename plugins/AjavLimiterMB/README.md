@@ -1,6 +1,6 @@
-# AjavLimiterMB 1.0.0 — stereo mastering effect for MPC
+# AjavLimiterMB 1.1.0 — stereo mastering effect for MPC
 
-Five-band custom-DSP limiter and adaptive mastering assistant with 31 editable parameters, 28 measured telemetry parameters, six factory programs and six touchscreen views. No Akai audio DSP is used. The official MPC SDK supplies only the plugin ABI, host parameter bindings, skin generation and packaging.
+Five-band custom-DSP limiter and adaptive mastering assistant with 31 editable parameters, 28 measured telemetry parameters, six factory programs and six touchscreen views. No Akai audio DSP is used. The official MPC SDK supplies only the plugin ABI, host parameter bindings, skin serialization and packaging. All six touch pages use original pixel-positioned console artwork, machined control filmstrips and real parameter bindings.
 
 ## Install
 MPC OS 3.10.1 or later. Unzip, then copy the whole `Ajav - VST - AjavLimiterMB` folder into `VST2 Plugins` at the root of a drive. Enable both **Enable Enhancements** and **External Plugin Support** in Preferences → Enhancements (Beta). Open an insert on the master bus and choose External Plugins → AjavLimiterMB. Begin with Transparent and enable Auto Master when desired.
