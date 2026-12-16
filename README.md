@@ -73,6 +73,7 @@ Screenshots marked live-DSP preview are the SDK's software render with values ca
 | Input/output metering | Calibrated peaks within 0.004 dB of reference sine measurements |
 | Limiting | 12 stress signals, 3 sample rates; exact sample ceiling and independent 8x reconstructed peak passed |
 | Auto mastering | Synthetic programme moved from −17.44 to −13.15 LU toward −12 LU |
+| Supplemental invariants | 100,000 max-window comparisons; time constants, stereo linking, polarity, amount-zero identity, trim and extreme automation all passed |
 | Physical hardware | Pending qualification |
 
 This build does not claim a certified true-peak or integrated LUFS meter; see the engineering specification for the measured reconstruction tests, K-weighted averaging and limitations. Clocked oversampling is in the detector only, not an oversampled nonlinear audio path. On-device CPU, repaint/knob response, long listening sessions and codec-transcoded peak behavior have not yet been validated.

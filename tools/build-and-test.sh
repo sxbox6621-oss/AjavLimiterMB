@@ -11,6 +11,8 @@ python3 tools/finalize_skin.py
 python3 sdk/tools/validate.py "$P" --strict | tee docs/validation/validation.log
 g++ -std=c++17 -O3 tests/dsp_audit.cpp -o "$B/dsp_audit"
 "$B/dsp_audit" dist | tee docs/validation/dsp-audit.log
+g++ -std=c++17 -O3 tests/invariants.cpp -o "$B/invariants"
+"$B/invariants" | tee docs/validation/invariants.log
 sdk/.sdk-tools/host_sim "$B/native/ajavlimitermb.so" test --seconds 3 --wav dist/host-render.wav | tee docs/validation/host-test.log
 g++ -std=c++17 -O2 -Isdk/framework tests/telemetry.cpp -o "$B/telemetry" -ldl
 "$B/telemetry" "$B/native/ajavlimitermb.so" > docs/validation/live-values.txt 2>docs/validation/telemetry.log

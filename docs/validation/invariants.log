@@ -1,0 +1,13 @@
+PASS: 100,000 random running-maximum values match brute-force 193-sample reference exactly
+PASS: 100 ms one-pole time constant reaches 1-e^-1 at sample rate
+PASS: 100 ms one-pole time constant reaches 1-e^-1 at sample rate
+PASS: 100 ms one-pole time constant reaches 1-e^-1 at sample rate
+PASS: fully linked limiter preserves 2:1 stereo ratio and applies exact cap
+PASS: reported GR equals actual applied linear gain
+PASS: correlation accurately reports identical or opposite polarity channels
+PASS: correlation accurately reports identical or opposite polarity channels
+PASS: Auto Master at Amount 0 gives bit-identical manual output
+Sub solo trim response: -5.999554 dB
+PASS: actual -6 dB trim matches calibrated isolated band level
+PASS: extreme dynamic crossover/threshold sweeps are finite and sample-ceiling bounded
+PASS: all supplemental invariants

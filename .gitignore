@@ -6,3 +6,4 @@ tests/telemetry
 tmp/
 __pycache__/
 dist/*.wav
+tests/invariants
